@@ -1,3 +1,5 @@
+import { moduleExpansions } from "./module-expansions";
+
 export type LessonSection = { heading: string; body: string; bullets?: string[] };
 export type Module = {
   id: number; title: string; stage: string; duration: string; summary: string;
@@ -137,6 +139,11 @@ export const modules: Module[] = [
  assignment:"Submit the capstone: product brief, user evidence, strategy, PRD, system architecture, evaluation plan, risk register, business case, roadmap, launch plan, and a 5-minute executive pitch."
 }
 ];
+
+modules.forEach((module) => {
+  const expansion = moduleExpansions[module.id];
+  if (expansion) Object.assign(module, expansion);
+});
 
 export const projects = [
  {number:"01",title:"Product Strategy Brief",after:"Module 4",description:"Define a real product opportunity, target users, outcomes, roadmap, and delivery backlog.",deliverables:["Problem and user definition","Product vision and value proposition","SWOT and competitive context","Outcome roadmap and prioritized backlog"]},
