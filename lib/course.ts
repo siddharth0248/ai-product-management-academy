@@ -36,13 +36,7 @@ export const modules: Module[] = [
  ],
  assignment:"Create a one- to two-page product brief for a product or service you know. Include: (1) target user and context; (2) problem statement and supporting evidence; (3) current workaround and its cost; (4) desired user outcome; (5) organizational or mission value; (6) one primary outcome metric and one guardrail, including baseline and proposed target; (7) three to five assumptions ranked by risk; and (8) the smallest practical test for the riskiest assumption. Add a short reflection explaining what you deliberately chose not to build yet."
 },
- quiz:[
- {question:"Which statement best describes product management?",options:["Tracking every task in a delivery schedule","Identifying valuable problems and guiding a product toward measurable outcomes","Writing all technical requirements alone","Owning only the launch date"],answer:1,explanation:"Product management centers on selecting problems, defining value, aligning teams, and learning from outcomes."},
- {question:"What is the most useful distinction between product and project management?",options:["Product management is only for software","Project management is strategic; product management is administrative","Project management coordinates a bounded effort; product management stewards ongoing product outcomes","There is no meaningful difference"],answer:2,explanation:"The roles overlap, but project management focuses on delivery coordination while product management focuses on ongoing product value and outcomes."},
- {question:"A team ships a feature but users do not adopt it. What should the PM ask first?",options:["How can we add more features?","Did we solve a real user problem, and what does adoption evidence show?","Can we announce the release again?","Can we mark the project complete?"],answer:1,explanation:"A launch is not proof of value. Investigate user need, usability, access, trust, and adoption barriers."}
- ],
- assignment:"Write a one-page product brief for a product you know. Include: target user, user problem, current workaround, desired outcome, organizational value, one measurable outcome metric, and three assumptions you would validate. Avoid starting with a feature list."
-},
+
 {
  id:2,title:"Product Foundations & Stakeholder Collaboration",stage:"Product foundations",duration:"6–8 hours",
  summary:"Build the communication, collaboration, and stakeholder skills needed to move a product forward.",
