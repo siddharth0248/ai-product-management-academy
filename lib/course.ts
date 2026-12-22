@@ -4,7 +4,7 @@ import { moduleReferences } from "./lesson-resources";
 export type LessonSection = { heading: string; body: string; bullets?: string[] };
 export type Module = {
   id: number; title: string; stage: string; duration: string; summary: string;
-  objectives: string[]; topics: string[]; sections: LessonSection[]; references: typeof moduleReferences[number] extends never ? never : { title: string; organization: string; url: string; note: string }[];
+  objectives: string[]; topics: string[]; sections: LessonSection[]; references?: { title: string; organization: string; url: string; note: string }[];
   quiz: { question: string; options: string[]; answer: number; explanation: string }[];
   assignment: string;
 };
