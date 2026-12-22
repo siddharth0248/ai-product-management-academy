@@ -146,6 +146,11 @@ export const modules: Module[] = [
 modules.forEach((module) => {
   const expansion = moduleExpansions[module.id];
   if (expansion) Object.assign(module, expansion);
+  module.sections = module.sections.map((section, index) => ({
+    ...section,
+    enrichment: unitEnrichments[module.id]?.[index],
+  }));
+  module.references = moduleReferences[module.id] || [];
 });
 
 export const projects = [
