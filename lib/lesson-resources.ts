@@ -46,7 +46,7 @@ export const moduleReferences: Record<number, LearningReference[]> = {
   8: [
     { title: "Artificial Intelligence Index Report", organization: "Stanford HAI", url: "https://aiindex.stanford.edu/report/", note: "Evidence on model capabilities, adoption, investment, and broader AI trends." },
     { title: "Foundation Model Transparency Index", organization: "Stanford CRFM", url: "https://crfm.stanford.edu/fmti/", note: "A framework for examining transparency across foundation model providers." },
-    { title: "Model selection and deployment guidance", organization: "Google Cloud", url: "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model- Garden", note: "Model choice and deployment concepts; verify current provider details before procurement." },
+    { title: "Model selection and deployment guidance", organization: "Google Cloud", url: "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models", note: "Model choice and deployment concepts; verify current provider details before procurement." },
     { title: "AI Risk Management Framework", organization: "NIST", url: "https://www.nist.gov/itl/ai-risk-management-framework", note: "Risk-based evaluation of model, vendor, and deployment choices." }
   ],
   9: [
