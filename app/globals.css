@@ -178,3 +178,17 @@ body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}
  .active-unit h3{font-size:20px}
  .active-unit p,.active-unit li{font-size:13px}
 }
+
+/* Deep-learning lesson blocks */
+.deep-learning{display:grid;gap:18px;margin:26px 0 8px}
+.deep-section,.worked-example,.practice-panel,.pitfalls-panel{padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.deep-section p,.worked-example p,.practice-panel p{font-size:15px;line-height:1.85;color:#43516a;margin:12px 0}
+.deep-label{font-size:10px;font-weight:800;letter-spacing:.13em;color:#59735f;margin-bottom:12px}
+.worked-example{background:#f7f8f4;border-color:#e5e9df}
+.worked-example h4{font-family:'Lora',serif;font-size:19px;color:var(--ink);margin:0 0 12px}
+.practice-panel{background:#f4f7fb}
+.practice-panel ul,.pitfalls-panel ul{padding-left:20px;margin:10px 0 0}
+.practice-panel li,.pitfalls-panel li{font-size:14px;line-height:1.7;color:#43516a;margin:6px 0}
+.pitfalls-panel{background:#fbf7f2;border-color:#eee4d8}
+.pitfalls-panel .deep-label{color:#946a3d}
+@media(max-width:640px){.deep-section,.worked-example,.practice-panel,.pitfalls-panel{padding:17px}}
