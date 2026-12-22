@@ -1,7 +1,9 @@
 import { moduleExpansions } from "./module-expansions";
 import { moduleReferences } from "./lesson-resources";
+import { unitEnrichments } from "./unit-enrichments";
+import type { UnitEnrichment } from "./unit-enrichments";
 
-export type LessonSection = { heading: string; body: string; bullets?: string[] };
+export type LessonSection = { heading: string; body: string; bullets?: string[]; enrichment?: UnitEnrichment };
 export type Module = {
   id: number; title: string; stage: string; duration: string; summary: string;
   objectives: string[]; topics: string[]; sections: LessonSection[]; references?: { title: string; organization: string; url: string; note: string }[];
