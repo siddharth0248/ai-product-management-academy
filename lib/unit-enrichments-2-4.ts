@@ -41,3 +41,30 @@ const specs: Record<number, LessonSpec[]> = {
 {topic:"Review and retrospective",core:"A retrospective is a structured opportunity to improve the system of work, not a venue for blame. Examine outcomes, flow, defects, incidents, coordination, and surprises. Ask what conditions made success easier or harder. Convert discussion into a small number of experiments with owners and review dates. A retrospective without follow-through teaches the team that feedback has no consequence.",tradeoff:"Metrics help reveal patterns but can encourage gaming if used to judge individuals. Use team-level measures and combine quantitative data with context. Psychological safety matters: people need to be able to report problems without fear, while still being accountable for actions and learning.",scenario:"The team repeatedly misses integration dates. A retrospective reveals that interface changes are agreed informally and downstream teams learn about them late.",decision:"Introduce versioned contracts and a change-notification policy, assign an integration owner, and review whether late dependency surprises decrease over the next cycle.",task:"Run a retrospective on a recent delivery. Use a timeline, identify systemic causes, select two improvement experiments, and define how results will be reviewed.",output:"A retrospective summary with owners, experiments, and follow-up dates.",pitfalls:["Turning retrospectives into blame sessions.","Collecting action items without owners.","Using velocity as an individual performance score."]}
 ]
 };
+
+
+export const enrichments24: Record<number, UnitEnrichment[]> = Object.fromEntries(
+  Object.entries(specs).map(([moduleId, units]) => [
+    Number(moduleId),
+    units.map((unit) => ({
+      explanation: [unit.core, unit.tradeoff],
+      workedExample: {
+        title: unit.topic,
+        scenario: unit.scenario,
+        reasoning: unit.tradeoff,
+        decision: unit.decision,
+      },
+      practice: {
+        instruction: unit.task,
+        deliverable: unit.output,
+        successCriteria: [
+          "The work is grounded in a clearly stated user or organizational need.",
+          "Evidence, assumptions, constraints, and trade-offs are distinguished.",
+          "The recommendation or artifact is specific enough for another team member to use.",
+          "The output identifies how the team will validate the result or learn from it.",
+        ],
+      },
+      pitfalls: unit.pitfalls,
+    })),
+  ]),
+);
